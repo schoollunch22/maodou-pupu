@@ -1,0 +1,22 @@
+《毛豆噗噗》 / "Maodou Pupu"
+Publisher / 發行：大享食育協會
+
+Interactive programming, motion design and sound effects:
+Copyright (c) 2026 Chun Fang Chien. All rights reserved.
+互動程式、動態設計與音效：版權所有 © 2026 Chun Fang Chien，保留所有權利。
+
+Artwork, illustrations and visual design:
+Copyright (c) 伴創意實驗所有限公司. All rights reserved.
+美術、插畫與視覺設計：版權所有 © 伴創意實驗所有限公司，保留所有權利。
+
+This work is made available for viewing in a web browser only. No license or
+right is granted to copy, reproduce, modify, redistribute, republish, sell,
+sublicense, or create derivative works from any part of it, in whole or in
+part, without prior written permission from the respective rights holders.
+
+本作品僅供在瀏覽器中觀看。未經各權利人事先書面同意，不得重製、複製、修改、
+轉載、散布、販售、再授權，或以任何部分製作衍生作品。
+
+Third-party components (e.g. jQuery, turn.js) remain subject to their own
+respective licenses.
+第三方元件（例如 jQuery、turn.js）仍適用其各自的授權條款。
